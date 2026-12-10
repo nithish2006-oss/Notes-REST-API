@@ -1,8 +1,8 @@
-# ?? Notes REST API
+# 📝 Notes REST API
 
-A RESTful Notes Management API built using **Python, Flask, and MongoDB**. This project allows users to create, manage, search, update, and delete notes through REST API endpoints.
+A RESTful Notes Management API built using **Python, Flask, and MongoDB**. This project allows users to create, retrieve, update, delete, search, and filter notes through REST API endpoints.
 
-## ?? Features
+## 🚀 Features
 
 - Create new notes
 - Retrieve all notes
@@ -14,50 +14,52 @@ A RESTful Notes Management API built using **Python, Flask, and MongoDB**. This 
 - Pagination support
 - Input validation
 - MongoDB database integration
-- JSON responses
+- JSON-based API responses
 
-## ??? Tech Stack
+## 🛠️ Tech Stack
 
-- Python 3
-- Flask
-- MongoDB
-- PyMongo
-- Flask-CORS
-- Python-dotenv
+- **Language:** Python 3
+- **Framework:** Flask
+- **Database:** MongoDB
+- **Database Driver:** PyMongo
+- **Cross-Origin Support:** Flask-CORS
+- **Environment Configuration:** Python-dotenv
 
-## ?? Project Structure
+## 📁 Project Structure
 
 ```text
 Notes-REST-API/
-�
-+-- app/
-�   +-- models/
-�   +-- routes/
-�   �   +-- notes.py
-�   +-- __init__.py
-�
-+-- .env
-+-- .gitignore
-+-- requirements.txt
-+-- run.py
+│
+├── app/
+│   ├── models/
+│   ├── routes/
+│   │   └── notes.py
+│   └── __init__.py
+│
+├── .env
+├── .gitignore
+├── requirements.txt
+└── run.py
 ```
 
-## ?? Installation & Setup
+## ⚙️ Installation & Setup
 
-### 1. Clone Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/nithish2006-oss/Notes-REST-API.git
 cd Notes-REST-API
 ```
 
-### 2. Create Virtual Environment
+### 2. Create a Virtual Environment
 
 ```bash
 py -m venv venv
 ```
 
-### 3. Activate Environment
+### 3. Activate the Virtual Environment
+
+**Windows PowerShell:**
 
 ```powershell
 .\venv\Scripts\Activate.ps1
@@ -71,51 +73,78 @@ pip install -r requirements.txt
 
 ### 5. Configure Environment Variables
 
-Create a `.env` file:
+Create a `.env` file in the project root directory:
 
 ```env
 MONGO_URI=mongodb://localhost:27017/
 DB_NAME=notes_db
 ```
 
-### 6. Run Application
+Make sure MongoDB is installed and running before starting the application.
+
+### 6. Run the Application
 
 ```bash
 python run.py
 ```
 
-Server:
+The API server will be available at:
 
-`http://127.0.0.1:5000`
+```text
+http://127.0.0.1:5000
+```
 
-## ?? API Endpoints
+## 📡 API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
-| POST | `/api/notes/` | Create a note |
-| GET | `/api/notes/` | Get all notes |
-| GET | `/api/notes/<id>` | Get note by ID |
-| PUT | `/api/notes/<id>` | Update a note |
+| POST | `/api/notes/` | Create a new note |
+| GET | `/api/notes/` | Retrieve all notes |
+| GET | `/api/notes/<id>` | Retrieve a note by ID |
+| PUT | `/api/notes/<id>` | Update an existing note |
 | DELETE | `/api/notes/<id>` | Delete a note |
 
-## ?? Search Notes
+## 🔍 Search Notes
 
-`GET /api/notes/?search=Python`
+Search notes using a keyword:
 
-## ?? Category Filtering
+```http
+GET /api/notes/?search=Python
+```
 
-`GET /api/notes/?category=Projects`
+## 🗂️ Category Filtering
 
-## ?? Pagination
+Retrieve notes belonging to a specific category:
 
-`GET /api/notes/?page=1&limit=5`
+```http
+GET /api/notes/?category=Projects
+```
 
-## ?? Combined Filtering
+## 📄 Pagination
 
-`GET /api/notes/?search=Flask&category=Projects&page=1&limit=5`
+Retrieve notes page by page:
 
-## ????? Author
+```http
+GET /api/notes/?page=1&limit=5
+```
 
-**Nithish K.S**
+## 🔗 Combined Filtering
 
-GitHub: https://github.com/nithish2006-oss
+Search and filter notes together with pagination:
+
+```http
+GET /api/notes/?search=Flask&category=Projects&page=1&limit=5
+```
+
+## 👨‍💻 Author
+
+**Nithish K.S**  
+Java Full Stack Developer | Python Developer | Data Analyst
+
+🌐 **Portfolio:** https://nithish2006-oss.github.io/Nithish-Portfolio-/
+
+💻 **GitHub:** https://github.com/nithish2006-oss
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
